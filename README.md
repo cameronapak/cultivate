@@ -12,7 +12,7 @@ Cultivate is a PKM tool where you can calmly brain dump, write, manage projects,
 
 ## Stack
 
-- [Wasp](https://wasp.sh) `^0.23.0` - a Rails-like framework for JS, with a focus on reducing boilerplate
+- [Wasp](https://wasp.sh) `^0.23.1` - a Rails-like framework for JS, with a focus on reducing boilerplate
 - [Tailwind CSS](https://tailwindcss.com/) `^4.3.0` - utility-first CSS
 - [Shadcn-ui](https://ui.shadcn.com/) - a beautiful component library/framework
 - [Lucide Icons](https://lucide.dev/) - Beautiful & consistent icons
@@ -20,7 +20,7 @@ Cultivate is a PKM tool where you can calmly brain dump, write, manage projects,
 ## How to Run
 
 1. Use Node `24.14.1`: `nvm use`
-2. Install the Wasp CLI: `npm i -g @wasp.sh/wasp-cli@0.23.0`
+2. Install the Wasp CLI: `npm i -g @wasp.sh/wasp-cli@0.23.1`
 3. Install Docker or [Orbstack](https://orbstack.dev/) (recommended for macOS).
 4. Run `npm install`
 5. Run `wasp ts-setup` if you ran `wasp clean` or removed `node_modules`.
