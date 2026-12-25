@@ -1,11 +1,11 @@
 # Wasp 0.23 Migration Notes
 
-Cultivate now targets Wasp `^0.23.0` after migrating from `^0.18.2` through the official Wasp migration paths.
+Cultivate now targets Wasp `^0.23.1` after migrating from `^0.18.2` through the official Wasp migration paths.
 
 ## Current Setup
 
 - Use Node `24.14.1` from `.nvmrc`.
-- Install Wasp from npm: `npm i -g @wasp.sh/wasp-cli@0.23.0`.
+- Install Wasp from npm: `npm i -g @wasp.sh/wasp-cli@0.23.1`.
 - Keep npm and `package-lock.json`.
 - Keep `.npmrc` with `min-release-age=7`.
 - Wasp app config now lives in `main.wasp.ts`.

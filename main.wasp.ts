@@ -3,7 +3,7 @@ import { App } from "wasp-config";
 const app = new App("shapeUp", {
   title: "Cultivate - A Calm PKM Tool",
   wasp: {
-    version: "^0.23.0",
+    version: "^0.23.1",
   },
   head: [
     '<meta name="description" content="Imagine if Notion & Basecamp had a baby. Cultivate is a PKM tool where you can calmly brain dump, write, manage projects, and get things done." />',
